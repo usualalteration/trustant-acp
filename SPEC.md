@@ -1203,7 +1203,9 @@ or developer-machine path.
   the parent only, and only with paths `design/<file>/<frame>.png` and `.md`.
 - The designs show as removable chips above the composer, at most 10. Sending
   adds their paths to the prompt, not their contents, and clears them; they come
-  back when sending fails. `!commands` leave them waiting. The sent turn shows
+  back when sending fails. The prompt also tells the agent to copy the
+  illustrations listed in a description into `src/assets/` and use them
+  unchanged, never to redraw them. `!commands` leave them waiting. The sent turn shows
   their names, and a template step keeps its text only.
 
 ## Header actions

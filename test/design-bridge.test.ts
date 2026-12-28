@@ -102,6 +102,8 @@ describe("prompt with designs", () => {
 		expect(prompt.startsWith("Build it\n\n<attached_designs>\n")).toBe(true);
 		expect(prompt).toContain('- "Shop / Home": description design/shop-abc/home.md, picture design/shop-abc/home.png');
 		expect(prompt).toContain("design/shop-abc/cart.md");
+		expect(prompt).toContain("copy the file with cp into src/assets/");
+		expect(prompt).toContain("Never redraw");
 		expect(prompt.endsWith("</attached_designs>")).toBe(true);
 	});
 });
